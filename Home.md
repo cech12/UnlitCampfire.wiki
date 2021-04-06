@@ -10,7 +10,11 @@ Campfires and Soul Campfires are lit for 2000 ticks (individually configurable) 
 
 ### Extinguish during rain
 
-Campfires extinguish when rain falls on it (configurable). Soul campfires can also be configured to extinguish during rain. (default disabled)
+Campfires extinguish when rain falls on it (time configurable). Soul campfires can also be configured to extinguish during rain. (default disabled)
+
+### More particles during rain (since 1.3.0)
+
+While a campfire is lit during rain, it has twice as many particles (factor configurable). Soul campfires as well.
 
 ### Dropping items
 
