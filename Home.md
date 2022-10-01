@@ -4,6 +4,8 @@ Placing a lit campfire is a hot task. Do something good for your hands and insta
 
 ![Campfire Placing](https://raw.githubusercontent.com/cech12/UnlitCampfire/1.16/material/campfire_placing.gif)
 
+There is also a resource pack called [Unlit Campfire Icons](https://www.curseforge.com/minecraft/texture-packs/unlit-campfire-icons) where the fire of the campfire icons is removed.
+
 ### Lit time
 
 Campfires and Soul Campfires are lit for 2000 ticks (individually configurable) and then extinguish by themselves. (can be deactivated)
@@ -23,8 +25,6 @@ Contained items are dropped off campfires and soul campfires when they extinguis
 ### Campfire destroying
 
 Campfires and soul campfires can be configured to be destroyed after they extinguish by themselves. (individually configurable) (default disabled)
-
-There is also a resource pack called [Unlit Campfire Icons](https://www.curseforge.com/minecraft/texture-packs/unlit-campfire-icons) where the fire of the campfire icons is removed.
 
 ### Adding burnable items (since 1.7.0.0)
 
