@@ -25,3 +25,19 @@ Contained items are dropped off campfires and soul campfires when they extinguis
 Campfires and soul campfires can be configured to be destroyed after they extinguish by themselves. (individually configurable) (default disabled)
 
 There is also a resource pack called [Unlit Campfire Icons](https://www.curseforge.com/minecraft/texture-packs/unlit-campfire-icons) where the fire of the campfire icons is removed.
+
+### Adding burnable items (since 1.7.0.0)
+
+By adding combustible/burnable items (like logs, sticks, coal, ...) to a lit (soul) campfire, the lit time can be extended. (default enabled)
+
+### Sleep time (since 1.7.0.0)
+
+It is possible to configure the campfires to be affected of the sleep time. When the option is active (default: disabled) The slept game ticks are added to the the lit time of a lit (soul) campfire.
+
+### Make campfires burn infinitely (since 1.7.0.0)
+
+A lit (soul) campfire can burn infinitely when you use Magma Cream on it. (item tag: "unlitcampfire:makes_campfire_infinite")
+
+### Generated campfires burn infinitely (since 1.7.0.0)
+
+Generated (soul) campfires burn infinitely by default (configurable).
