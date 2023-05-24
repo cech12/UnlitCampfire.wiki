@@ -6,6 +6,8 @@ Placing a lit campfire is a hot task. Do something good for your hands and insta
 
 This mod is compatible with [The One Probe](https://github.com/McJtyMods/TheOneProbe) and shows the lit time and the infinity status in the block info. (since 1.6.2.0)
 
+This mod is compatible with [Jade](https://github.com/Snownee/Jade) and shows the lit time and the infinity status in the block info. (since 1.7.1.0)
+
 There is also a resource pack called [Unlit Campfire Icons](https://www.curseforge.com/minecraft/texture-packs/unlit-campfire-icons) where the fire of the campfire icons is removed.
 
 ### Lit time
