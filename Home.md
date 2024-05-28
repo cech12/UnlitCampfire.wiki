@@ -4,7 +4,7 @@ Placing a lit campfire is a hot task. Do something good for your hands and insta
 
 ![Campfire Placing](https://raw.githubusercontent.com/cech12/UnlitCampfire/1.16/material/campfire_placing.gif)
 
-### Dependencies
+## Dependencies
 
 The Fabric / Quilt version needs the following mods:
 
@@ -33,6 +33,8 @@ https://github.com/CaffeineMC/lithium-fabric/wiki/Configuration-File#mixinworldb
 ### Texture Packs
 
 There is also a resource pack called [Unlit Campfire Icons](https://www.curseforge.com/minecraft/texture-packs/unlit-campfire-icons) where the fire of the campfire icons is removed.
+
+## Features
 
 ### Lit time
 
