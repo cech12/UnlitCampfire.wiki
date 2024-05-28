@@ -4,9 +4,33 @@ Placing a lit campfire is a hot task. Do something good for your hands and insta
 
 ![Campfire Placing](https://raw.githubusercontent.com/cech12/UnlitCampfire/1.16/material/campfire_placing.gif)
 
+### Dependencies
+
+The Fabric / Quilt version needs the following mods:
+
+- Fabric API ([Github](https://github.com/FabricMC/fabric), [Curseforge](https://www.curseforge.com/minecraft/mc-mods/fabric-api), [Modrinth](https://modrinth.com/mod/fabric-api)) 
+- Cloth Config API ([Github](https://github.com/shedaniel/cloth-config), [Curseforge](https://www.curseforge.com/minecraft/mc-mods/cloth-config), [Modrinth](https://modrinth.com/mod/cloth-config))
+
+## Compatibility
+
+### The One Probe
+
 This mod is compatible with [The One Probe](https://github.com/McJtyMods/TheOneProbe) and shows the lit time and the infinity status in the block info. (since 1.6.2.0)
 
+### Jade
+
 This mod is compatible with [Jade](https://github.com/Snownee/Jade) and shows the lit time and the infinity status in the block info. (since 1.7.1.0)
+
+### Lithium (Fabric)
+
+Lithium is optimizing campfires in such a way that it does not tick, when no item is on the campfire. There is a Lithium config option to disable this optimization.
+You only need to add the following line into the `lithium.properties` config file:
+```
+mixin.world.block_entity_ticking=false
+```
+https://github.com/CaffeineMC/lithium-fabric/wiki/Configuration-File#mixinworldblock_entity_ticking
+
+### Texture Packs
 
 There is also a resource pack called [Unlit Campfire Icons](https://www.curseforge.com/minecraft/texture-packs/unlit-campfire-icons) where the fire of the campfire icons is removed.
 
