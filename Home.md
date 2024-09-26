@@ -27,7 +27,7 @@ Lithium is optimizing campfires in such a way that it does not tick, when no ite
 ```
 mixin.world.block_entity_ticking.sleeping.campfire=false
 ```
-https://github.com/CaffeineMC/lithium-fabric/wiki/Configuration-File#mixinworldblock_entity_ticking
+https://github.com/CaffeineMC/lithium-fabric/wiki/Configuration-File
 
 ### Texture Packs
 
