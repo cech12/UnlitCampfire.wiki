@@ -25,7 +25,7 @@ This mod is compatible with [Jade](https://github.com/Snownee/Jade) and shows th
 
 Lithium is optimizing campfires in such a way that it does not tick, when no item is on the campfire. Since 1.20.4-2.3.0.1 and 1.20.6-2.5.0.1 there is **nothing to do** and the mods are compatible. In earlier versions you need to disable the config option for this optimization. You only need to add the following line into the `lithium.properties` config file:
 ```
-mixin.world.block_entity_ticking=false
+mixin.world.block_entity_ticking.sleeping.campfire=false
 ```
 https://github.com/CaffeineMC/lithium-fabric/wiki/Configuration-File#mixinworldblock_entity_ticking
 
