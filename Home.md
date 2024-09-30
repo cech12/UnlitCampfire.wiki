@@ -47,6 +47,12 @@ There is also a resource pack called [Unlit Campfire Icons](https://www.cursefor
 
 Campfires and Soul Campfires are lit for 2000 ticks (individually configurable) and then extinguish by themselves. (can be deactivated)
 
+### Run out indicator time
+
+_since 1.20.1-1.9.1.0, 1.20.4-2.3.1.0, 1.20.6-2.5.1.0, 1.21-3.1.1.0_
+
+The light level of a campfire decreases when the remaining time (ticks) is lower than this configured value. (does not affect infinite campfires) (default 600)
+
 ### Extinguish during rain
 
 Campfires extinguish when rain falls on it (time configurable). Soul campfires can also be configured to extinguish during rain. (default disabled)
@@ -66,6 +72,12 @@ Campfires and soul campfires can be configured to be destroyed after they exting
 ### Adding burnable items (since 1.7.0.0)
 
 By adding combustible/burnable items (like logs, sticks, coal, ...) to a lit (soul) campfire, the lit time can be extended. (default enabled)
+
+### Max Lit Time Extension
+
+_since 1.20.1-1.9.1.0, 1.20.4-2.3.1.0, 1.20.6-2.5.1.0, 1.21-3.1.1.0_
+
+The time (ticks) a campfire can be filled up additionally until adding burnables is not possible. (adding burnables must be active) (default 2000)
 
 ### Sleep time (since 1.7.0.0)
 
