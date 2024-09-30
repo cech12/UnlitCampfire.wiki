@@ -51,7 +51,7 @@ Campfires and Soul Campfires are lit for 2000 ticks (individually configurable) 
 
 _since 1.20.1-1.9.1.0, 1.20.4-2.3.1.0, 1.20.6-2.5.1.0, 1.21-3.1.1.0_
 
-The light level of a campfire decreases when the remaining time (ticks) is lower than this configured value. (does not affect infinite campfires) (default 600)
+The light level of a (soul) campfire decreases when the remaining time (ticks) is lower than this configured value. (does not affect infinite campfires) (default 600) (0 deactivates this behaviour)
 
 ### Extinguish during rain
 
@@ -77,7 +77,7 @@ By adding combustible/burnable items (like logs, sticks, coal, ...) to a lit (so
 
 _since 1.20.1-1.9.1.0, 1.20.4-2.3.1.0, 1.20.6-2.5.1.0, 1.21-3.1.1.0_
 
-The time (ticks) a campfire can be filled up additionally until adding burnables is not possible. (adding burnables must be active) (default 2000)
+The time (ticks) a (soul) campfire can be filled up additionally until adding burnables is not possible. (is added to the configured lit time) (adding burnables must be active) (default 2000)
 
 ### Sleep time (since 1.7.0.0)
 
