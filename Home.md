@@ -29,6 +29,14 @@ mixin.world.block_entity_ticking.sleeping.campfire=false
 ```
 https://github.com/CaffeineMC/lithium-fabric/wiki/Configuration-File
 
+### Canary (Forge/Neoforge)
+
+Canary (Lithium fork) is optimizing campfires in such a way that it does not tick, when no item is on the campfire. Since 1.20.1-1.9.1.1, 1.20.4-2.3.1.1, 1.20.6-2.5.1.1 and 1.21-3.1.1.2 there is **nothing to do** and the mods are compatible. In earlier versions you need to disable the config option for this optimization. You only need to add the following line into the `canary.properties` config file:
+```
+mixin.world.block_entity_ticking.sleeping.campfire=false
+```
+https://github.com/AbdElAziz333/Canary/wiki/Configuration-File#mixinworldblock_entity_tickingsleepingcampfire
+
 ### Texture Packs
 
 There is also a resource pack called [Unlit Campfire Icons](https://www.curseforge.com/minecraft/texture-packs/unlit-campfire-icons) where the fire of the campfire icons is removed.
