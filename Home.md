@@ -61,10 +61,6 @@ Campfires extinguish when rain falls on it (time configurable). Soul campfires c
 
 While a campfire is lit during rain, it has twice as many particles (factor configurable). Soul campfires as well.
 
-### Dropping items
-
-Contained items are dropped off campfires and soul campfires when they extinguish by themselves or by rain. (configurable)
-
 ### Campfire destroying
 
 Campfires and soul campfires can be configured to be destroyed after they extinguish by themselves. (individually configurable) (default disabled)
